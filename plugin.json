@@ -1,0 +1,21 @@
+{
+  "name": "vscode-chinese-pack",
+  "displayName": "VS Code 简体中文汉化插件",
+  "version": "1.0.1",
+  "description": "面向 VS Code 版 Google Antigravity 扩展的简体中文全量汉化插件：提供 Webview 界面与菜单/设置汉化、智能体中文交互规则、自定义词典热更新，以及扩展升级后的自动检测与一键恢复能力。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查当前 VS Code Antigravity 扩展的汉化状态",
+    "应用或重新同步 VS Code Antigravity 简体中文汉化",
+    "添加自定义界面中文词条，或一键恢复官方英文原版"
+  ],
+  "author": {
+    "name": "Miku",
+    "url": "https://github.com/miku394046"
+  },
+  "homepage": "https://github.com/miku394046/antigravity-vscode-chinese-pack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miku394046/antigravity-vscode-chinese-pack"
+  }
+}

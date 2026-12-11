@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Node / Logs / Temp
+node_modules/
+npm-debug.log*
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Runtime / Local data
+custom-dict.json
+.data/

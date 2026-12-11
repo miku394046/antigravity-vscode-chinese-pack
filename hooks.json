@@ -1,0 +1,11 @@
+{
+  "vscode-zh-session-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node scripts/session-check.js",
+        "timeout": 5
+      }
+    ]
+  }
+}
